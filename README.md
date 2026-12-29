@@ -1,122 +1,97 @@
 <h1 align="center">Hi 👋, I'm Arbaz Murme</h1>
-<h3 align="center">Senior Software Developer | MERN Stack | System Design | DevOps</h3>
+<h3 align="center">MERN Stack & Full Stack Developer | Solapur, Maharashtra, India</h3>
 
 <p align="center">
+  <a href="https://arbazmurme.in"><img src="https://img.shields.io/badge/Portfolio-arbazmurme.in-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/arbajmurme/"><img src="https://img.shields.io/badge/LinkedIn-arbajmurme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:arbazmurme@gmail.com"><img src="https://img.shields.io/badge/Email-arbazmurme%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://arbazmurme.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/arbazmurme"><img src="https://img.shields.io/badge/GitHub-arbazmurme-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/arbajmurme"><img src="https://img.shields.io/badge/LinkedIn-arbajmurme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arbazmurme&label=Profile%20Views&color=0ea5e9&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/arbazmurme?label=Followers&style=flat&color=22c55e" alt="followers" />
-  <img src="https://img.shields.io/github/stars/arbazmurme?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=flat&color=f59e0b" alt="stars" />
+  <a href="https://arbazmurme.in/work">Projects</a> •
+  <a href="https://arbazmurme.in/portfolio">Experience</a> •
+  <a href="https://arbazmurme.in/blog">Blog</a> •
+  <a href="https://arbazmurme.in/contact">Contact</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=arbazmurme&label=Profile%20Views&color=0ea5e9&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/arbazmurme?label=Followers&style=flat&color=22c5e9" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/arbazmurme?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=flat&color=f59e0b" alt="Stars" />
 </p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-Senior Software Developer with experience building scalable distributed systems and high-performance web applications using the MERN stack.
-
-- Delivered production platforms serving `80K+ users`
-- Reduced latency by `40%`
-- Optimized infrastructure cost by `20%`
-- Focused on `System Design`, `Redis Caching`, `Nginx Load Balancing`, and `Cloud Infrastructure`
+- 🌐 **Official Portfolio:** [arbazmurme.in](https://arbazmurme.in) ([Projects](https://arbazmurme.in/work) | [Experience](https://arbazmurme.in/portfolio) | [Blog](https://arbazmurme.in/blog) | [Contact](https://arbazmurme.in/contact))
+- 💼 **Current Role:** Full Stack Developer at **Dexterous Technology**
+  - Building & scaling **EWShopping**, a multi-vendor marketplace serving **3,000+ active sellers** and **80k+ monthly traffic**
+  - Implementing **AI-powered search**, **Next.js 14 SSR**, **Redis** caching, **Nginx** load balancing, and **CI/CD** pipelines
+- 📍 **Location:** Solapur, Maharashtra, India
 
 ---
 
-## Tech Stack
-
-### Languages
-`JavaScript (ES6+)` `Python`
+## 🛠️ Tech Stack
 
 ### Frontend
-`React.js` `Next.js` `React Native` `Tailwind CSS` `Redux Toolkit`
+![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-### Backend
-`Node.js` `Express.js` `REST APIs` `MongoDB` `MySQL`
+### Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white)
 
-### Systems & Architecture
-`Distributed Systems` `RBAC` `Multi-Tenant Architecture` `Redis` `SEO`
+### AI & GenAI
+![Generative AI](https://img.shields.io/badge/Generative_AI-6366F1?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-4F46E5?style=flat-square)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square)
 
 ### DevOps & Cloud
-`AWS (EC2, S3, Lambda)` `Nginx` `PM2` `CI/CD (GitHub Actions)` `Cloudflare`
-
-### Tools
-`Firebase` `Postman` `Lighthouse` `Google Analytics`
-
----
-
-## Experience
-
-### Senior Software Developer — Dexterous Technology
-`Jan 2025 - Present` | `Hyderabad`
-
-- Promoted within 11 months for leading platform upgrade
-- Improved performance by `30%`
-- Built `5+ scalable MERN applications` serving `50K+ users`
-- Increased API speed by `40%` using Redis and DB optimization
-- Achieved `99.9% uptime` with Nginx and PM2
-- Reduced AWS cost by `20%`
-
-### React.js Developer Trainee — Lejhro Technology
-`Jul 2024 - Dec 2024`
-
-- Improved UI load speed by `25%`
-- Optimized state management using Redux Toolkit
-- Reduced production bugs by `15%`
-
-### Web Development Intern — Naresh IT
-`2021`
-
-- Built a full-stack e-commerce system
-- Improved backend response time by `20%`
-- Implemented secure authentication
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### EWShopping — AI Multi-Vendor Marketplace
-- `80K+ users` and `3000+ sellers`
-- Distributed architecture with `Nginx + PM2`
-- `RBAC + JWT + Firebase OTP`
-- AI search and SEO improvements driving `+35% traffic`
-- Redis caching reducing DB load by `60%`
-
-### KiranaWorld — E-Commerce Platform
-- `1000+ products` system
-- Razorpay and wallet integration
-- Admin dashboard with REST APIs
-- Improved transaction success by `25%`
-
-### Driveome — Ride & Delivery App
-- Real-time tracking with `Socket.IO + Maps`
-- UPI, Razorpay, and PayU integration
-- Referral system improving retention by `20%`
-
-### SalonTreat — Booking Platform
-- Slot booking workflow
-- Improved operational efficiency by `35%`
-
-### Rajyabharat — News Platform
-- Multi-reporter system with RBAC
-- Multilingual support
-- Page speed improved by `40%`
+| Project | Description | Live Link |
+| :--- | :--- | :--- |
+| **EWShopping** | AI-powered multi-vendor marketplace serving 3,000+ active sellers & 80k+ monthly traffic with Next.js 14 SSR, Redis & Nginx | [ewshopping.com](https://ewshopping.com/) |
+| **FoodSide** | Highway food delivery & route-based online ordering platform | [foodside.co.in](https://foodside.co.in/) |
+| **SalonTreat** | Salon & pet care service booking marketplace (Next.js web & React Native apps) | [salontreat.com](https://salontreat.com/) |
+| **Driveome** | Ride & package transfer platform with real-time tracking & payments | [driveome.com](https://driveome.com/) |
+| **KiranaWorld** | Multi-vendor grocery & e-commerce platform with Razorpay & wallet integration | [kiranaworld.in](https://kiranaworld.in/) |
+| **MyGoldenWeb** | Real estate property listing platform with city/price filtering & admin panel | [mygoldenweb.com](https://mygoldenweb.com/) |
+| **AZ Shop** | Full-stack MERN e-commerce platform ([GitHub](https://github.com/arbazmurme/E-Commerce-frontend)) | [Live Demo](https://e-commerce-frontend-topaz-delta.vercel.app/) |
+| **RentNow** | Full-stack rental platform ([GitHub](https://github.com/arbazmurme/RentNow)) | [Live Demo](https://rentnow-a40f.onrender.com/) |
 
 ---
 
-## Education
-
-**Bachelor of Computer Applications (BCA)**  
-DAV Velankar College, Solapur University  
-Score: `73.03%`
-
----
-
-## Dynamic GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=arbazmurme&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
@@ -138,15 +113,9 @@ Score: `73.03%`
 
 ---
 
-## Let's Connect
+## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/arbajmurme
-- GitHub: https://github.com/arbazmurme
-- Portfolio: https://arbazmurme.vercel.app/
-- Email: arbazmurme@gmail.com
-
----
-
-## Fun Fact
-
-`I build systems that scale 🚀 and perform ⚡`
+- 🌐 **Portfolio:** [https://arbazmurme.in](https://arbazmurme.in)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/arbajmurme/](https://www.linkedin.com/in/arbajmurme/)
+- 📧 **Email:** [arbazmurme@gmail.com](mailto:arbazmurme@gmail.com)
+- 🐙 **GitHub:** [https://github.com/arbazmurme](https://github.com/arbazmurme)
